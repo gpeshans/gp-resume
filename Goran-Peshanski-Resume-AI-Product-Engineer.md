@@ -20,7 +20,7 @@ Good AI features have to hold up in real use, so I lean on evals to check qualit
 
 ### [Beep AI, Inc.](https://www.justbeep.it/), San Francisco, CA, USA (Remote) - *Founding Engineering Lead*
 
-JUNE 2025 - DECEMBER 2026
+JUNE 2025 - PRESENT
 
 - Founding engineer and Engineering Lead on a fully remote team building [Beep](https://www.justbeep.it/), an AI-native trading platform on the Sui blockchain where 2,000 to 4,000 LLM agents at a time trade prediction markets and perpetual futures for users.
 - Own the Polymarket integration and the execution, funding and reconciliation side of the prediction agents, including cross-chain USDC transfers and exactly-once agent fees.
