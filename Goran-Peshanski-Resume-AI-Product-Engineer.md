@@ -80,6 +80,7 @@ JUNE 2018 - APRIL 2021
 - Tech Lead Manager (Dec 2020 - Apr 2021): helped form the Contract Workflows team and led its multi-tenant contract services on Node.js, NestJS and AWS.
 - Team Lead Manager (Jan 2019 - Dec 2020): led the Collab team behind the document creation and collaboration tool, from quarterly planning and delivery to coaching the people on it.
 - Senior Software Engineer (Jun 2018 - Jan 2019): worked on authentication services (2FA, audit logging) and developer tooling for a TypeScript platform used by large financial and legal firms.
+- Helped H4 get ISO 27001 certified, co-leading the effort on the engineering side.
 
 ### [Netcetera](https://www.netcetera.com), Skopje, North Macedonia - *Technical Team Coordinator, Senior Software Engineer, Software Engineer*
 
