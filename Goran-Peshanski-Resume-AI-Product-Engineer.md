@@ -41,6 +41,15 @@ OCTOBER 2024 - JUNE 2025
 - Built playbook-driven contract review, where a company's own playbook shapes the review prompts, the order of redlines and the confidence score.
 - Added specialist agents and the router that picks the right one for each request, routing checks in the team's intent eval, and template ingestion with pgvector embeddings.
 
+### [Jeeves, Inc.](https://www.tryjeeves.com/), Miami, FL, USA (Remote) - *Engineering Team Lead*
+
+MAY 2022 - OCTOBER 2024
+
+- Technical lead for the fully remote Customer Accounting and Underwriting teams, setting quarterly objectives with Product and owning planning, delivery and stakeholder expectations.
+- Designed and led the new Customer Accounting module, which lets customers connect their ERPs and sync data into [Jeeves](https://www.tryjeeves.com/), and built the SAP integration.
+- Led the design and build of the ETL pipeline that pulls data from multiple sources into underwriting.
+- Played a key role in the Cards team's rewrite of the card transaction processing engine, making it scalable and resilient.
+
 ## Open Source
 
 ### [Spencer](https://github.com/gpeshans/spencer) - *Creator*
@@ -54,18 +63,35 @@ JULY 2026 - PRESENT
 - Hardened the SQL layer with a parser-based allow-list, read-only transactions and row-level security, including protection against a published bypass of the Postgres MCP Pro server.
 - Wrote the LLM layer with validated structured output, model fallback, prompt caching and spend limits.
 
+### [Quotavore](https://github.com/Igor-G/quotavore) - *Contributor*
+
+DECEMBER 2026 - PRESENT
+
+- [Quotavore](https://github.com/Igor-G/quotavore) is an open-source, local-first tracker of Claude subscription and Claude Code usage. It shows how close you are to your plan limits and recommends changes that save tokens, each one previewed and reversible.
+- Built the meter's handling of plan changes in Rust: when a plan changes mid-window (say Max to Ultra), the meter follows the new limits from the first response that shows them, and the status line, menu bar, reports and warnings update to match.
+
 Earlier open-source work: core contributor to [h4bff](https://github.com/hfour/h4bff), H4's TypeScript web framework; contributor to [Envaridator](https://github.com/hfour/envaridator), environment variable validation for Node.js; co-maintainer of [valdr](https://github.com/netceteragroup/valdr), an AngularJS validation library.
 
+## Projects
+
+### [GlotBee](https://glotbee.com) - *Core contributor*
+
+NOVEMBER 2026
+
+- [GlotBee](https://glotbee.com) is an AI product for translating and proofreading documents, such as PDF, Word, Markdown and HTML, for translators and agencies. It is in pre-launch.
+- Built the layout evaluation, a set of invented documents that measures how well a translation keeps the original layout, including right-to-left scripts such as Arabic.
+- Built the sign-in terms flow: people accept the current Terms of use and confirm the Privacy notice at sign-in, every sign-in is recorded, and new versions go live from the admin portal without a code change.
+- Added in-app notifications, with a bell in the top bar, and split the test suite into tiers so the quick run takes about a minute.
+
+### Tint - *Creator*
+
+DECEMBER 2026 - PRESENT
+
+- Tint is a full management tool that offers an AI assistant for small interior design and architecture studios of up to five people. It is in private beta. Tap a project to start its timer, and Tint keeps the hours, shows where the week went, writes PDF reports and gives each project a few AI insights on request.
+- Built with Next.js 16, React 19 and TypeScript, on Supabase Postgres with row-level security and invite-only Google sign-in.
+- Claude, through the Anthropic API, writes the project insights. An eval suite checks them, and a per-task cost report tracks what the AI requests spend.
+
 ## Earlier Experience
-
-### [Jeeves, Inc.](https://www.tryjeeves.com/), Miami, FL, USA (Remote) - *Engineering Team Lead*
-
-MAY 2022 - OCTOBER 2024
-
-- Technical lead for the fully remote Customer Accounting and Underwriting teams, setting quarterly objectives with Product and owning planning, delivery and stakeholder expectations.
-- Designed and led the new Customer Accounting module, which lets customers connect their ERPs and sync data into [Jeeves](https://www.tryjeeves.com/), and built the SAP integration.
-- Led the design and build of the ETL pipeline that pulls data from multiple sources into underwriting.
-- Played a key role in the Cards team's rewrite of the card transaction processing engine, making it scalable and resilient.
 
 ### [VERO Leasing, Inc.](https://sayvero.com/), New York, NY, USA (Remote) - *Technical Team Lead, Senior Software Engineer*
 
