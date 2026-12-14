@@ -2,7 +2,7 @@
 
 # Goran Peshanski
 
-**AI Product Engineer**
+**AI Product Engineer | Engineering Lead**
 
 Skopje, North Macedonia
 
@@ -10,9 +10,9 @@ Email: pesanski.goran@gmail.com · LinkedIn: [linkedin.com/in/goran-peshanski](h
 
 ## Summary
 
-AI Product Engineer and technical leader with 13+ years of experience, the last two spent building AI-native products end to end: LLM agents that run in production, the evals and tooling that keep them reliable, and AI features that stream straight into the product.
+AI Product Engineer and technical leader with 13+ years of experience, the last two and a half years building AI-native products end to end: LLM agents that run in production, the evals and tooling that keep them reliable, and AI features that stream straight into the product.
 
-At Beep AI, that means working across the AI stack of a platform where thousands of LLM agents trade for users at any given time, from the agent engine and shared LLM layer to MCP tools and evals. Before that, I built the contract-drafting engine at Cimphony AI, and in my own time I created [Spencer](https://github.com/gpeshans/spencer), an open-source AI reporting tool for Supabase.
+At [Beep AI](https://www.justbeep.it/), that means working across the AI stack of a platform where 2,000 to 4,000 LLM agents trade for users at any given time, from the agent engine and shared LLM layer to MCP tools and evals. A replay eval there led to a model switch that made each sponsored trading call about 16x faster and about 85% cheaper. I built the LLM composer and agentic execution engine behind [Mosh](https://app.justbeep.it/mosh), an AI-managed investing product. Before that, I built the contract-drafting engine at Cimphony AI, and in my own time I created [Spencer](https://github.com/gpeshans/spencer), an open-source AI reporting tool for Supabase.
 
 Good AI features have to hold up in real use, so I lean on evals to check quality, cost and latency before trusting anything in production. Eight-plus years of leading engineering teams, most of them fully remote, have taught me to turn product goals into clear plans, explain trade-offs simply, and give engineers room to own their work.
 
@@ -22,33 +22,35 @@ Good AI features have to hold up in real use, so I lean on evals to check qualit
 
 JUNE 2025 - PRESENT
 
-- Founding engineer and Engineering Lead on a fully remote team building [Beep](https://www.justbeep.it/), an AI-native trading platform on the Sui blockchain where 2,000 to 4,000 LLM agents at a time trade prediction markets and perpetual futures for users.
-- Own the Polymarket integration and the execution, funding and reconciliation side of the prediction agents, including cross-chain USDC transfers and exactly-once agent fees.
-- Co-built the shared LLM layer that every agent runs on: a model registry across the major providers, an audit log of LLM decisions, and tracking of every call's cost and response time, which drives agent budgets and credit alerts and lets us replace a model that slows down or hangs.
-- Built replay evals that rerun real production prompts against other models and settings, comparing quality, latency and cost against a noise floor. One of them led to a model switch that made sponsored agents about 16x faster and up to 85% cheaper.
-- Contributed to Beep's MCP server, writing early wallet and product tools and the shared Zod-typed tool definition that both the MCP tools and the LangChain agents build on.
-- Built Money Talks, a chat agent for Beep users with streamed answers, pgvector memory, text-to-SQL and generated charts.
-- Made the platform hold up at scale: reworked the agent scheduler after a single hung model call stalled every agent, load-tested production with mock agents, and got it ready for up to 2,500 agents at the Token2049 conference.
-- Led [Mosh](https://app.justbeep.it/mosh) from first idea to launch in under four weeks, driving product decisions and coordinating backend, web, iOS and Android. Mosh turns a user's investing idea into an AI-managed basket of perpetual futures, and I built the LLM composer behind it.
+- **Role:** Founding engineer and Engineering Lead on a fully remote, highly autonomous team building [Beep](https://www.justbeep.it/), an AI-native trading platform on Sui where 2,000 to 4,000 LLM agents at a time trade prediction markets and perpetual futures for users.
+- **Prediction markets:** Own the Polymarket integration and the execution, funding and reconciliation of the prediction agents, including cross-chain USDC transfers and exactly-once agent fees.
+- **Shared LLM layer:** Co-built the layer every agent runs on: a model registry across the major providers, an audit log of LLM decisions, and tracking of every call's cost and response time, which drives agent budgets, credit alerts and model replacement when one slows or hangs.
+- **Model selection and eval:** Built replay evals that rerun real production prompts against other models and settings, comparing quality, latency and cost against a noise floor. One led to a model switch: the median sponsored trading call went from 112 seconds to about 7, roughly 16x faster, and about 85% cheaper per call.
+- **MCP tools:** Contributed early wallet and product tools to Beep's MCP server, plus the shared Zod-typed tool definition that both the MCP tools and the LangChain agents build on.
+- **Chat agent:** Built Money Talks, a chat agent for Beep users with streamed answers, pgvector memory, text-to-SQL and generated charts.
+- **Scale:** Got the platform ready for up to 2,500 agents at the Token2049 conference: sponsored agents now trade every 15 minutes, for a third of the model spend, and a sponsor-wallet pool and queue cut free-agent claim waits from about 45 seconds to about 6.
+- **[Mosh](https://app.justbeep.it/mosh):** Led the product from first code to real-money launch in under five weeks, driving product decisions and coordinating backend, web, iOS and Android. Mosh turns an investing idea into an AI-managed basket of perpetual futures on Hyperliquid, and I built its LLM composer and agentic execution engine.
 
 ### [Cimphony AI, Inc.](https://www.linkedin.com/company/cimphony-ai/), San Francisco, CA, USA (Remote) - *Engineering Lead*
 
 OCTOBER 2024 - JUNE 2025
 
-- Engineering Lead in a small, fully remote team building Cimphony, an AI-native platform that drafts, reviews and tracks contracts for startups and SMBs.
-- Built the contract-drafting engine: a planning model outlines the document, a second model writes each section, and drafts stream live over SSE and pick up where they left off after a dropped connection.
-- Added a model-comparison mode to the drafting pipeline and ran side-by-side reviews across providers, which put GPT-4.1 for planning and Claude Sonnet 4 for drafting into production.
-- Built playbook-driven contract review, where a company's own playbook shapes the review prompts, the order of redlines and the confidence score.
-- Added specialist agents and the router that picks the right one for each request, routing checks in the team's intent eval, and template ingestion with pgvector embeddings.
+- **Team:** Part of a small, fully remote team of independent contributors building Cimphony, an AI-native platform that drafts, reviews and tracks contracts for startups and SMBs. Each engineer owned large product areas and drove features end to end.
+- **Drafting:** Built the contract-drafting engine: a planning model outlines each document, a second model writes each section, and drafts stream live over SSE, resuming after a dropped connection.
+- **Model selection:** Added a model-comparison mode and ran side-by-side reviews across providers, which put GPT-4.1 for planning and Claude Sonnet 4 for drafting into production.
+- **Review:** Built playbook-driven contract review, where a company's own playbook shapes the review prompts, redline order and confidence score.
+- **Agents and templates:** Added specialist agents and a router that picks the right one for each request, routing checks in the team's intent eval, and template ingestion with pgvector embeddings.
+- **Document conversion:** Built style-preserving conversion between DOCX, HTML and PDF.
 
 ### [Jeeves, Inc.](https://www.tryjeeves.com/), Miami, FL, USA (Remote) - *Engineering Team Lead*
 
 MAY 2022 - OCTOBER 2024
 
-- Technical lead for the fully remote Customer Accounting and Underwriting teams, setting quarterly objectives with Product and owning planning, delivery and stakeholder expectations.
-- Designed and led the new Customer Accounting module, which lets customers connect their ERPs and sync data into [Jeeves](https://www.tryjeeves.com/), and built the SAP integration.
-- Led the design and build of the ETL pipeline that pulls data from multiple sources into underwriting.
-- Played a key role in the Cards team's rewrite of the card transaction processing engine, making it scalable and resilient.
+- **Role:** Technical lead for the fully remote Customer Accounting and Underwriting teams, setting quarterly objectives with Product and owning planning, delivery and stakeholder expectations.
+- **ERP sync:** Designed and led the new Customer Accounting module, which lets customers connect their ERPs and sync data into [Jeeves](https://www.tryjeeves.com/).
+- **Other features:** Led and built several independent features, including the transaction exporter and the SAP integration.
+- **Underwriting data:** Led the design and build of the ETL pipeline that pulls data from multiple sources into underwriting.
+- **Card processing:** Played a key role in the Cards team's rewrite of the card transaction processing engine, making it scalable and resilient.
 
 ## Open Source
 
