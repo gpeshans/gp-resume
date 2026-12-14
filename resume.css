@@ -12,6 +12,10 @@ ul { margin: 1pt 0 2.5pt; padding-left: 12pt; }
 li { margin: 0 0 1pt; }
 a { color: #1d4ed8; text-decoration: none; }
 h2, h3 { break-after: avoid; }
+/* Start the Jeeves entry on a new page, so its title is not left alone at the foot of page 1. */
+h3:has(a[href="https://www.tryjeeves.com/"]) { break-before: page; }
+/* Start the H4 entry on a new page, so its title is not left alone at the foot of the previous page. */
+h3:has(a[href="https://www.linkedin.com/company/hfour/"]) { break-before: page; }
 li, h3 + p { break-inside: avoid; }
 img { float: right; width: 22mm; height: 22mm; object-fit: cover; border-radius: 50%; margin: 0 0 0 5mm; }
 body > p:first-child { margin: 0; }

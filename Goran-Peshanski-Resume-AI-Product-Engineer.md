@@ -23,7 +23,8 @@ Good AI features have to hold up in real use, so I lean on evals to check qualit
 JUNE 2025 - PRESENT
 
 - **Role:** Founding engineer and Engineering Lead on a fully remote, highly autonomous team building [Beep](https://www.justbeep.it/), an AI-native trading platform on Sui where 2,000 to 4,000 LLM agents at a time trade prediction markets and perpetual futures for users.
-- **Prediction markets:** Own the Polymarket integration and the execution, funding and reconciliation of the prediction agents, including cross-chain USDC transfers and exactly-once agent fees.
+- **Prediction markets:** Own the Polymarket integration, including its funding flow (deposits, withdrawals and cross-chain USDC transfers), the execution and reconciliation of the prediction agents, and exactly-once agent fees.
+- **Customizable agents:** Users define their own trading agents with plain-language instructions, and each agent runs on those instructions within limits on leverage and trade size, with a conservative default when the instructions are empty. I built the first version.
 - **Shared LLM layer:** Co-built the layer every agent runs on: a model registry across the major providers, an audit log of LLM decisions, and tracking of every call's cost and response time, which drives agent budgets, credit alerts and model replacement when one slows or hangs.
 - **Model selection and eval:** Built replay evals that rerun real production prompts against other models and settings, comparing quality, latency and cost against a noise floor. One led to a model switch: the median sponsored trading call went from 112 seconds to about 7, roughly 16x faster, and about 85% cheaper per call.
 - **MCP tools:** Contributed early wallet and product tools to Beep's MCP server, plus the shared Zod-typed tool definition that both the MCP tools and the LangChain agents build on.
