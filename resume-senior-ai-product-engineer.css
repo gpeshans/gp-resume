@@ -12,7 +12,7 @@ ul { margin: 1pt 0 2.5pt; padding-left: 12pt; }
 li { margin: 0 0 1pt; }
 a { color: #1d4ed8; text-decoration: none; }
 h2, h3 { break-after: avoid; }
-/* Resume v2 only: no forced page breaks, so the CV stays compact. A heading stays with its first line, and a date line stays with its first bullet. */
+/* Resume only: no forced page breaks, so the CV stays compact. A heading stays with its first line, and a date line stays with its first bullet. */
 h3 + p { break-after: avoid; }
 li, h3 + p { break-inside: avoid; }
 img { float: right; width: 22mm; height: 22mm; object-fit: cover; border-radius: 50%; margin: 0 0 0 5mm; }
