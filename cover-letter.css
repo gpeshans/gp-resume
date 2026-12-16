@@ -1,0 +1,8 @@
+@page { size: A4; margin: 16mm 20mm 14mm; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 10.4pt; line-height: 1.42; color: #1a1a1a; margin: 0; font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0, "dlig" 0; }
+h1 { font-size: 18pt; font-weight: 700; margin: 0 0 10pt; }
+h1 + p { font-size: 10.4pt; color: #1a1a1a; margin: 0 0 12pt; }
+p { margin: 0 0 7pt; }
+ul { margin: 0 0 7pt; padding-left: 13pt; }
+li { margin: 0 0 4pt; }
+a { color: #1d4ed8; text-decoration: none; }
